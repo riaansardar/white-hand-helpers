@@ -1,0 +1,1 @@
+Place your original header.png and helper.png images in this folder.

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium home cleaning, repairs, car detailing and computer support.">
+  <title>The White Hand Helpers | Premium Home & Personal Services</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-[#111111] bg-white overflow-x-hidden">
+<header class="bg-white border-b border-[#E5E5E5] sticky top-0 z-50 shadow-sm">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
+    <a href="#" class="flex items-center gap-3">
+      <div class="logo-mark">WH</div>
+      <div><span class="heading-font text-2xl font-semibold">The White Hand</span><span class="block text-xs tracking-[2px] text-[#444]">HELPERS</span></div>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium">
+      <a href="#services">Services</a><a href="#about">About</a><a href="#why-us">Why Us</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+923135769787" class="phone-link hidden lg:flex"><i class="fa-solid fa-phone"></i> +92 313 5769787</a>
+      <a href="https://wa.me/923216210582?text=Hello%20The%20White-Hand%20Helpers%2C%20I%20would%20like%20a%20quote" target="_blank" rel="noopener" class="btn-primary"><span>Get a Quote</span> <i class="fa-brands fa-whatsapp"></i></a>
+      <button id="mobile-menu-btn" class="md:hidden text-2xl p-2" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+    <nav class="px-6 py-6 flex flex-col gap-5 text-lg">
+      <a href="#services">Services</a><a href="#about">About Us</a><a href="#why-us">Why Choose Us</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a>
+      <a href="tel:+923135769787">+92 313 5769787</a><a href="tel:+923306971112">+92 330 6971112</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero-bg min-h-[82vh] flex items-center py-16">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+    <div class="space-y-7">
+      <div class="inline-flex items-center gap-2 bg-[#FDECEC] text-[#C1121F] text-sm font-semibold px-5 py-2 rounded-full"><span class="w-2 h-2 bg-[#C1121F] rounded-full animate-pulse"></span> ESTABLISHED 2025 • PREMIUM SERVICE</div>
+      <h1 class="heading-font text-5xl md:text-7xl leading-tight font-semibold tracking-tight">Expert hands.<br><span class="text-[#C1121F]">Trusted excellence.</span></h1>
+      <p class="text-xl text-[#444] max-w-lg">Premium home cleaning, repairs, car detailing, computer support and more — delivered with precision and care.</p>
+      <div class="flex flex-wrap gap-4">
+        <button class="btn-primary" data-open-modal="quote-modal">Get a Free Quote <i class="fa-brands fa-whatsapp"></i></button>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+      <div class="pt-3"><div class="text-amber-400 text-xl">★★★★★</div><p class="text-sm text-[#444]">Customer-focused professional services</p></div>
+    </div>
+    <div class="relative"><div class="absolute -inset-4 bg-red-100 rounded-[3rem] -rotate-3"></div><img src="images/header.png" alt="Professional service expert" class="relative w-full rounded-3xl shadow-2xl object-cover hero-image" onerror="this.style.display='none'"><div class="image-fallback relative rounded-3xl">The White Hand Helpers</div></div>
+  </div>
+</section>
+
+<section id="services" class="section-pad">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14"><span class="eyebrow">WHAT WE OFFER</span><h2 class="section-title">Our Premium Services</h2></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7">
+      <article class="service-card"><div class="service-icon">🧼</div><h3>Deep Cleaning</h3><p>Thorough cleaning of your entire home — kitchens, bathrooms, floors, and more.</p><button class="btn-primary w-full" data-open-modal="booking-modal" data-service="Deep Cleaning">Book Service</button></article>
+      <article class="service-card"><div class="service-icon">🔧</div><h3>Home Repairs</h3><p>Expert plumbing, electrical, carpentry, painting, construction and general maintenance.</p><button class="btn-primary w-full" data-open-modal="booking-modal" data-service="Home Repairs">Book Service</button></article>
+      <article class="service-card"><div class="service-icon">🚗</div><h3>Car Wash &amp; Detailing</h3><p>Professional exterior wash, interior cleaning and full vehicle detailing.</p><button class="btn-primary w-full" data-open-modal="booking-modal" data-service="Car Wash & Detailing">Book Service</button></article>
+      <article class="service-card"><div class="service-icon">💻</div><h3>Computer &amp; Tech Support</h3><p>Virus removal, setup, repairs, networking and software support.</p><button class="btn-primary w-full" data-open-modal="booking-modal" data-service="Computer & Tech Support">Book Service</button></article>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section-pad bg-[#F5F5F5]">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
+    <div><img src="images/helper.png" alt="Our service team" class="rounded-3xl shadow-xl w-full about-image" onerror="this.style.display='none'"><div class="image-fallback rounded-3xl">Our Team</div></div>
+    <div class="space-y-6"><span class="eyebrow">OUR STORY</span><h2 class="section-title text-left">Hands you can trust</h2><p class="text-lg text-[#444]">Since 2025, The White Hand Helpers has been delivering reliable, professional services for homes, cars, and technology.</p><div class="grid grid-cols-2 gap-8"><div><div class="stat-number">180+</div><div>Projects monthly</div></div><div><div class="stat-number">98%</div><div>Repeat clients</div></div></div></div>
+  </div>
+</section>
+
+<section id="why-us" class="section-pad">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+    <div><h2 class="section-title text-left mb-10">Why Choose Us?</h2><div class="space-y-8">
+      <div class="flex gap-5"><span class="text-4xl">🔒</span><div><h3 class="font-semibold text-lg">Verified &amp; Trusted</h3><p class="text-[#555]">We aim to provide dependable, professional service.</p></div></div>
+      <div class="flex gap-5"><span class="text-4xl">⭐</span><div><h3 class="font-semibold text-lg">Quality Focused</h3><p class="text-[#555]">Careful work and attention to customer satisfaction.</p></div></div>
+      <div class="flex gap-5"><span class="text-4xl">🕒</span><div><h3 class="font-semibold text-lg">Flexible Scheduling</h3><p class="text-[#555]">Contact us to discuss a time that works for you.</p></div></div>
+    </div></div>
+    <div class="bg-[#111] text-white p-10 md:p-12 rounded-3xl"><p class="text-2xl italic">“Professional, reliable and always on time. They handled everything perfectly!”</p><div class="mt-7"><div class="font-semibold">Customer feedback</div><div class="text-sm opacity-70">The White Hand Helpers</div></div></div>
+  </div>
+</section>
+
+<section id="testimonials" class="section-pad bg-[#F5F5F5]">
+  <div class="max-w-7xl mx-auto px-6"><div class="text-center mb-14"><h2 class="section-title">Client Testimonials</h2></div>
+    <div class="grid md:grid-cols-3 gap-7">
+      <article class="testimonial"><div class="text-[#C1121F] mb-4">★★★★★</div><p>“My home has never been cleaner. Amazing service!”</p><div class="mt-6 text-sm font-semibold">Arsim Sao</div></article>
+      <article class="testimonial"><div class="text-[#C1121F] mb-4">★★★★★</div><p>“Car looks brand new after detailing. Highly recommended.”</p><div class="mt-6 text-sm font-semibold">Hira Ashraf</div></article>
+      <article class="testimonial"><div class="text-[#C1121F] mb-4">★★★★★</div><p>“Fast computer repair and friendly technician.”</p><div class="mt-6 text-sm font-semibold">The Alpha</div></article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section-pad">
+  <div class="max-w-4xl mx-auto px-6"><div class="bg-white border rounded-3xl p-7 md:p-14 shadow-xl">
+    <div class="text-center mb-10"><h2 class="section-title">Ready for exceptional service?</h2><p class="mt-4 text-lg text-[#555]">Tell us what you need. We'll get back to you.</p></div>
+    <form id="contact-form" class="space-y-6">
+      <div class="grid md:grid-cols-2 gap-5"><label>Full Name<input name="name" type="text" required maxlength="80" placeholder="Your full name"></label><label>Phone Number<input name="phone" type="tel" required maxlength="25" placeholder="+92..."></label></div>
+      <label>Email (optional)<input name="email" type="email" maxlength="120" placeholder="you@example.com"></label>
+      <label>Service Needed<select name="service" required><option value="">Select a service...</option><option>Deep Cleaning</option><option>Home Repairs</option><option>Car Wash & Detailing</option><option>Computer & Tech Support</option><option>Other</option></select></label>
+      <label>Message / Details<textarea name="message" rows="5" required maxlength="2000" placeholder="Tell us what you need"></textarea></label>
+      <button class="btn-primary w-full justify-center py-4" type="submit">Submit Request <i class="fa-solid fa-paper-plane"></i></button>
+      <p class="form-status" id="contact-status" role="status"></p>
+    </form>
+  </div></div>
+</section>
+</main>
+
+<footer class="bg-[#111] text-white"><div class="max-w-7xl mx-auto px-6 py-16">
+  <div class="grid md:grid-cols-4 gap-10"><div class="md:col-span-2"><div class="flex items-center gap-3 mb-5"><div class="logo-mark footer-mark">WH</div><span class="heading-font text-2xl font-semibold">The White Hand Helpers</span></div><p class="text-gray-400 max-w-md">Delivering home, auto, and tech services with care and integrity.</p></div>
+  <div><h3 class="font-semibold mb-5">Company</h3><div class="footer-links"><a href="#about">About Us</a><a href="#contact">Contact</a></div></div>
+  <div><h3 class="font-semibold mb-5">Contact</h3><div class="footer-links"><a href="tel:+923135769787">+92 313 5769787</a><a href="tel:+923306971112">+92 330 6971112</a><a href="https://wa.me/923216210582" target="_blank" rel="noopener">WhatsApp</a></div></div></div>
+  <div class="border-t border-gray-800 mt-12 pt-7 text-xs text-gray-500">© <span id="year"></span> The White Hand Helpers. All rights reserved.</div>
+</div></footer>
+
+<!-- Quote Modal -->
+<div id="quote-modal" class="modal hidden" aria-hidden="true"><div class="modal-panel"><div class="modal-heading"><h2>Get a Free Quote</h2><button type="button" class="modal-close" data-close-modal aria-label="Close">×</button></div>
+<form id="quote-form" class="modal-form"><input name="name" required maxlength="80" placeholder="Your full name"><input name="phone" required maxlength="25" placeholder="Phone number"><input name="email" type="email" maxlength="120" placeholder="Email (optional)"><textarea name="message" rows="4" required maxlength="2000" placeholder="Brief description of your needs"></textarea><button class="btn-primary w-full justify-center" type="submit">SEND REQUEST</button><p class="form-status" id="quote-status" role="status"></p></form></div></div>
+
+<!-- Booking Modal -->
+<div id="booking-modal" class="modal hidden" aria-hidden="true"><div class="modal-panel"><div class="modal-heading"><h2>Book Your Service</h2><button type="button" class="modal-close" data-close-modal aria-label="Close">×</button></div>
+<form id="booking-form" class="modal-form"><input name="name" required maxlength="80" placeholder="Your full name"><input name="phone" required maxlength="25" placeholder="Phone number"><input name="email" type="email" maxlength="120" placeholder="Email (optional)"><input name="address" required maxlength="250" placeholder="Service address"><select name="service" required><option value="">Select service...</option><option>Deep Cleaning</option><option>Home Repairs</option><option>Car Wash & Detailing</option><option>Computer & Tech Support</option><option>Other</option></select><textarea name="message" rows="3" maxlength="2000" placeholder="Additional details or preferred date/time"></textarea><button class="btn-primary w-full justify-center" type="submit">CONFIRM BOOKING</button><p class="form-status" id="booking-status" role="status"></p></form></div></div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
